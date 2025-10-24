@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nmsql"
+version = "1.0.0"
+description = "NMSQL"
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.7"
+authors = [
+    {name = "shipeng"},
+]
+dependencies = [
+    "pymysql",
+    "tabulate",
+]
+
+[project.optional-dependencies]
+io = [
+    "xlrd",
+    "xlwt",
+    "openpyxl",
+]
+db = [
+    "psycopg",
+]
+
